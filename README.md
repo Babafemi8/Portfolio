@@ -121,7 +121,7 @@ I'm open to opportunities in Data Analytics, Business Intelligence, Reporting an
 
 - **Email:** akanjibabafemi633@gmail.com
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/babafemi-akanji/)
-- **GitHub:** [Explore my repositories](PASTE-GITHUB-URL-HERE)
+- **Mobile:** +2348108462891
 
 Thanks for visiting my portfolio!
 
