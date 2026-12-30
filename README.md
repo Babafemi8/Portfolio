@@ -51,7 +51,7 @@ To analyse the cancer burden in Nigeria by identifying the cancers contributing 
 - Identification of high-burden cancers.
 - Data visualization and insight generation.
 
-**Dashboard:** [View Dashboard](PASTE-DASHBOARD-LINK-HERE)
+**Dashboard:** ![View Dashboard](Screenshot 2026-12-30 151230.png)
 
 
 ---
