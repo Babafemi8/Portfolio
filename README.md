@@ -80,7 +80,7 @@ To analyse hospital activity and identify patterns in patient demand across depa
 - Weekday and operational trend analysis.
 - KPI monitoring and dashboard development.
 
-**Dashboard:** [View Dashboard](PASTE-DASHBOARD-LINK-HERE)
+**Dashboard:** ![View Dashboard](Screenshot 2026-12-30 150832.png)
 
 
 ---
@@ -109,7 +109,7 @@ To evaluate sales performance and understand revenue distribution across geograp
 - Sales representative performance monitoring.
 - Interactive dashboard development and KPI tracking.
 
-**Dashboard:** [View Dashboard](Screenshot 2026-12-30 145803.png)
+**Dashboard:** ![View Dashboard](Screenshot 2026-12-30 145803.png)
 
 
 
